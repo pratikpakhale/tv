@@ -10,26 +10,26 @@
     "lint": "oxlint"
   },
   "dependencies": {
-    "@clerk/nextjs": "^7.6.2",
-    "@tanstack/react-query": "^5.101.4",
-    "@vercel/blob": "^2.6.1",
-    "lucide-react": "^1.27.0",
-    "next": "^16.2.12",
-    "react": "^19.2.7",
-    "react-dom": "^19.2.7",
-    "zustand": "^5.0.14"
+    "@clerk/nextjs": "^7.13.0",
+    "@tanstack/react-query": "^5.108.7",
+    "@vercel/blob": "^2.9.0",
+    "lucide-react": "^1.89.0",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zustand": "^5.1.0"
   },
   "devDependencies": {
-    "@serwist/turbopack": "^9.5.12",
-    "@tailwindcss/postcss": "^4.3.3",
-    "@types/node": "^24.13.2",
-    "@types/react": "^19.2.17",
-    "@types/react-dom": "^19.2.3",
+    "@serwist/turbopack": "^9.6.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
     "esbuild": "^0.28.2",
     "oxlint": "^1.71.0",
-    "postcss": "^8.5.24",
-    "serwist": "^9.5.12",
-    "tailwindcss": "^4.3.3",
+    "postcss": "^8.5.34",
+    "serwist": "^9.6.0",
+    "tailwindcss": "^4.3.5",
     "typescript": "~6.0.2"
   }
 }
